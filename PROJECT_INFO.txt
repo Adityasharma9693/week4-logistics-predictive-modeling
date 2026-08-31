@@ -1,0 +1,7 @@
+Week 4 Task: Predictive Modeling and Optimization in Logistics Systems
+Target: Delivery_Time_min
+Dataset: 1,200 simulated logistics shipments
+Primary model: Tuned Random Forest Regression
+Test MAE: approximately 9.53 minutes
+Test RMSE: approximately 11.79 minutes
+Test R2: approximately 0.751
